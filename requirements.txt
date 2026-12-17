@@ -4,7 +4,6 @@ Brotli @ file:///croot/brotli-split_1714483155106/work
 certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1725278078093/work/certifi
 charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
 comm @ file:///home/conda/feedstock_root/build_artifacts/comm_1710320294760/work
-conceptgraph==1.0.0
 debugpy @ file:///croot/debugpy_1690905042057/work
 decorator @ file:///home/conda/feedstock_root/build_artifacts/decorator_1641555617451/work
 exceptiongroup @ file:///home/conda/feedstock_root/build_artifacts/exceptiongroup_1720869315914/work
@@ -22,7 +21,6 @@ Jinja2 @ file:///croot/jinja2_1730902924303/work
 joblib==1.4.2
 jupyter_client @ file:///home/conda/feedstock_root/build_artifacts/jupyter_client_1726610684920/work
 jupyter_core @ file:///home/conda/feedstock_root/build_artifacts/jupyter_core_1727163409502/work
-llava==1.2.2.post1
 Markdown==3.7
 MarkupSafe @ file:///croot/markupsafe_1704205993651/work
 matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1713250518406/work

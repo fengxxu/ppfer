@@ -38,3 +38,7 @@ The training has three steps.
 - Train feature compensation network - s2. 
 - Train the video-based FER network - s3.
 
+## License
+
+This project is licensed under the Apache License 2.0.
+See the [LICENSE](LICENSE) file for details.
